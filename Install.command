@@ -1,9 +1,10 @@
 #!/bin/bash
 set -euo pipefail
-export PATH=/usr/bin:/bin:/usr/sbin:/sbin
-dir=$(mktemp -d)
+cd "$(dirname "$0")"
+pkg='Xingyao14-EFI-R48-Offline-1.0.zip'
+[[ -f "$pkg" ]] || { echo "请将 $pkg 放在脚本旁，或直接双击解压后的 Install.command。"; exit 1; }
+echo 'f98432f63bbbd24efd15f4df7f293f9867626580843c6e3e04dedd9475f04230  Xingyao14-EFI-R48-Offline-1.0.zip' | /usr/bin/shasum -a 256 -c -
+dir=$(/usr/bin/mktemp -d)
 trap 'rm -rf "$dir"' EXIT
-curl --proto '=https' --proto-redir '=https' --retry 2 -fsSL 'https://github.com/toamdou/Xingyao14-OpenCore/releases/download/1.0/Xingyao14-EFI-1.0.zip' -o "$dir/package.zip"
-echo 'f028e213221db69581fb84242fce71703466f440c7481d8c437daa416ed379a7  package.zip' | (cd "$dir" && shasum -a 256 -c -)
-unzip -q "$dir/package.zip" -d "$dir"
-bash "$dir/Xingyao14-EFI-1.0/Install.command" "$@"
+/usr/bin/unzip -q "$pkg" -d "$dir"
+/bin/bash "$dir/Xingyao14-EFI-R48-Offline-1.0/Install.command" "$@"
