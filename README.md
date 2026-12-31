@@ -1,5 +1,7 @@
 # 星耀 14 P916F · OpenCore 1.0.8
 
+`Templates/EFI.plist` 已同步 R72 装机配置，沿用公开模板的空身份。CPU 模板与 1.0 离线包仍为历史版本。R72 尚待重启验证。
+
 [下载 OpenCore 1.0.8 加速版 ZIP](https://github.com/toamdou/Xingyao14-OpenCore/releases/download/1.0/Xingyao14-EFI-R48-Offline-1.0.zip) · [安装与回退](Tahoe/README.md) · [星耀整机索引](https://github.com/toamdou/xingyao14-macos-tahoe)
 
 **离线安装** · 完整解压 Release 的 Offline ZIP，双击包内 `Install.command`，授权一次即可。无需联网、开发工具或预装 Python。仓库根目录脚本仅接受同目录的离线 ZIP。

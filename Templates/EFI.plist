@@ -117,7 +117,8 @@
 		<array>
 			<dict>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>BaseSkip</key>
 				<integer>0</integer>
 				<key>Comment</key>
@@ -155,7 +156,8 @@
 			</dict>
 			<dict>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>BaseSkip</key>
 				<integer>0</integer>
 				<key>Comment</key>
@@ -195,7 +197,8 @@
 			</dict>
 			<dict>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>BaseSkip</key>
 				<integer>0</integer>
 				<key>Comment</key>
@@ -497,15 +500,19 @@
 				<key>BundlePath</key>
 				<string>AppleMCEReporterDisabler.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -515,15 +522,18 @@
 				<key>BundlePath</key>
 				<string>Lilu.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/Lilu</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -551,7 +561,8 @@
 				<key>BundlePath</key>
 				<string>BlueToolFixup.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -567,9 +578,50 @@
 				<key>Arch</key>
 				<string>Any</string>
 				<key>BundlePath</key>
+				<string>BrightnessKeys.kext</string>
+				<key>Comment</key>
+				<string>
+          </string>
+				<key>Enabled</key>
+				<false/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/BrightnessKeys</string>
+				<key>MaxKernel</key>
+				<string>
+          </string>
+				<key>MinKernel</key>
+				<string>
+          </string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>Any</string>
+				<key>BundlePath</key>
+				<string>IntelBTPatcher.kext</string>
+				<key>Comment</key>
+				<string>
+          </string>
+				<key>Enabled</key>
+				<false/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/IntelBTPatcher</string>
+				<key>MaxKernel</key>
+				<string>25.99.99</string>
+				<key>MinKernel</key>
+				<string>25.0.0</string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>Any</string>
+				<key>BundlePath</key>
 				<string>IntelBluetoothFirmware.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -605,15 +657,18 @@
 				<key>BundlePath</key>
 				<string>IntelMKLFixup.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/IntelMKLFixup</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -623,13 +678,15 @@
 				<key>BundlePath</key>
 				<string>NVMeFix.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/NVMeFix</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
 				<string>18.0.0</string>
 				<key>PlistPath</key>
@@ -641,15 +698,18 @@
 				<key>BundlePath</key>
 				<string>RestrictEvents.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/RestrictEvents</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -659,15 +719,18 @@
 				<key>BundlePath</key>
 				<string>VirtualSMC.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VirtualSMC</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -713,15 +776,18 @@
 				<key>BundlePath</key>
 				<string>SMCBatteryManager.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/SMCBatteryManager</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -731,15 +797,18 @@
 				<key>BundlePath</key>
 				<string>SMCLightSensor.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/SMCLightSensor</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -749,15 +818,18 @@
 				<key>BundlePath</key>
 				<string>USBToolBox.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/USBToolBox</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -771,11 +843,14 @@
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -785,15 +860,18 @@
 				<key>BundlePath</key>
 				<string>XY74I2C.kext/Contents/PlugIns/VoodooI2CServices.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooI2CServices</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -803,15 +881,18 @@
 				<key>BundlePath</key>
 				<string>XY74I2C.kext/Contents/PlugIns/VoodooGPIO.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooGPIO</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -839,15 +920,18 @@
 				<key>BundlePath</key>
 				<string>XY74I2C.kext/Contents/PlugIns/VoodooInput.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooInput</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -857,15 +941,18 @@
 				<key>BundlePath</key>
 				<string>XY74I2C.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooI2C</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -875,15 +962,18 @@
 				<key>BundlePath</key>
 				<string>VoodooI2CHID.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooI2CHID</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -911,15 +1001,18 @@
 				<key>BundlePath</key>
 				<string>VoodooPS2Controller.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooPS2Controller</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -929,15 +1022,18 @@
 				<key>BundlePath</key>
 				<string>VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<false/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooInput</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -947,15 +1043,18 @@
 				<key>BundlePath</key>
 				<string>VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooPS2Keyboard</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -965,15 +1064,18 @@
 				<key>BundlePath</key>
 				<string>VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooPS2Mouse</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -983,15 +1085,18 @@
 				<key>BundlePath</key>
 				<string>VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VoodooPS2Trackpad</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>
+          </string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -1006,6 +1111,24 @@
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/ForbiddenItlwm</string>
+				<key>MaxKernel</key>
+				<string>25.99.99</string>
+				<key>MinKernel</key>
+				<string>25.0.0</string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>Any</string>
+				<key>BundlePath</key>
+				<string>PhxXhciKick.kext</string>
+				<key>Comment</key>
+				<string>AMD Phoenix USB xHCI interrupt workaround for Tahoe</string>
+				<key>Enabled</key>
+				<false/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/PhxXhciKick</string>
 				<key>MaxKernel</key>
 				<string>25.99.99</string>
 				<key>MinKernel</key>
@@ -1171,9 +1294,11 @@
 			<key>DummyPowerManagement</key>
 			<true/>
 			<key>MaxKernel</key>
-			<string></string>
+			<string>
+        </string>
 			<key>MinKernel</key>
-			<string></string>
+			<string>
+        </string>
 		</dict>
 		<key>Force</key>
 		<array/>
@@ -1334,7 +1459,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _commpage_populate | Remove rdmsr | 10.13+</string>
 				<key>Count</key>
@@ -1370,7 +1496,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _cpuid_set_cache_info | Set CPUID proper instead of 4 | 10.13+</string>
 				<key>Count</key>
@@ -1406,7 +1533,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _cpuid_set_generic_info | Remove wrmsr(0x8B) | 10.13+</string>
 				<key>Count</key>
@@ -1442,7 +1570,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _cpuid_set_generic_info | Replace rdmsr(0x8B) with constant 186 | 10.13+</string>
 				<key>Count</key>
@@ -1478,7 +1607,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _cpuid_set_generic_info | Set flag=1 | 10.13+</string>
 				<key>Count</key>
@@ -1514,7 +1644,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _cpuid_set_generic_info | Disable check to allow leaf7 | 10.13+</string>
 				<key>Count</key>
@@ -1550,7 +1681,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _cpuid_set_generic_info | Disable check to allow leaf7 | 15.0+</string>
 				<key>Count</key>
@@ -1586,7 +1718,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _cpuid_set_info | GenuineIntel to AuthenticAMD | 10.13-11.0</string>
 				<key>Count</key>
@@ -1659,7 +1792,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _cpuid_set_cpufamily | Force CPUFAMILY_INTEL_PENRYN | 10.13-11.2</string>
 				<key>Count</key>
@@ -1733,7 +1867,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _i386_init | Remove 3 rdmsr calls | 10.13+</string>
 				<key>Count</key>
@@ -1771,7 +1906,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey, XLNC | Remove version check and panic | 10.13+</string>
 				<key>Count</key>
@@ -1921,7 +2057,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>Visual | thread_quantum_expire, thread_unblock, thread_invoke | Remove non-monotonic time panic | 12.0+</string>
 				<key>Count</key>
@@ -1959,7 +2096,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>Visual | thread_invoke, thread_dispatch | Remove non-monotonic time panic | 12.0-26.3</string>
 				<key>Count</key>
@@ -1997,7 +2135,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>laobamac | thread_invoke, thread_dispatch | Remove non-monotonic time panic | 26.4+</string>
 				<key>Count</key>
@@ -2035,7 +2174,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>algrey | _mtrr_update_action | fix PAT | 10.13+</string>
 				<key>Count</key>
@@ -2072,7 +2212,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>Shaneee | _mtrr_update_action | Fix PAT | 10.13+</string>
 				<key>Count</key>
@@ -2109,7 +2250,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>Algrey / Zormeister | _mtrr_update_action | Fix PAT | 15.0+</string>
 				<key>Count</key>
@@ -2146,7 +2288,8 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
 				<string>Shaneee / Zormeister | _mtrr_update_action | Fix PAT | 15.0+</string>
 				<key>Count</key>
@@ -2436,7 +2579,8 @@
 			<key>HideAuxiliary</key>
 			<false/>
 			<key>InstanceIdentifier</key>
-			<string></string>
+			<string>
+        </string>
 			<key>LauncherOption</key>
 			<string>Disabled</string>
 			<key>LauncherPath</key>
@@ -2742,9 +2886,11 @@
 		<array>
 			<dict>
 				<key>Arguments</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>HideVerbose</key>
@@ -2756,9 +2902,11 @@
 			</dict>
 			<dict>
 				<key>Arguments</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>HideVerbose</key>
@@ -2770,9 +2918,11 @@
 			</dict>
 			<dict>
 				<key>Arguments</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>HideVerbose</key>
@@ -2784,9 +2934,11 @@
 			</dict>
 			<dict>
 				<key>Arguments</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>HideVerbose</key>
@@ -2798,9 +2950,11 @@
 			</dict>
 			<dict>
 				<key>Arguments</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Comment</key>
-				<string></string>
+				<string>
+          </string>
 				<key>Enabled</key>
 				<true/>
 				<key>HideVerbose</key>
@@ -2835,9 +2989,11 @@
 			<key>ClearScreenOnModeSwitch</key>
 			<false/>
 			<key>ConsoleFont</key>
-			<string></string>
+			<string>
+        </string>
 			<key>ConsoleMode</key>
-			<string></string>
+			<string>
+        </string>
 			<key>DirectGopRendering</key>
 			<false/>
 			<key>ForceResolution</key>
@@ -2859,7 +3015,8 @@
 			<key>ReplaceTabWithSpace</key>
 			<false/>
 			<key>Resolution</key>
-			<string></string>
+			<string>
+        </string>
 			<key>SanitiseClearScreen</key>
 			<false/>
 			<key>TextRenderer</key>
